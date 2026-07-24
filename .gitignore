@@ -1,0 +1,4 @@
+﻿data/
+.Rlib/
+results/
+logs/*.log

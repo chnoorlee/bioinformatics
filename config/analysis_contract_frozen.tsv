@@ -1,0 +1,31 @@
+key	value	rationale
+contract_version	1.0	Frozen before differential results
+random_seed	2026	All random procedures
+multiple_testing	Benjamini-Hochberg	All multiplicity-controlled tests
+bulk_deg_fdr	0.05	Specification threshold
+bulk_deg_abs_log2fc	0.25	Specification threshold
+gse166831_method	DESeq2	Integer raw counts
+gse166831_design	~ batch + condition	Balanced known within-dataset batch
+gse166831_expression_filter	CPM >= 1 in at least 5 of 18 samples	Majority of the smaller group
+gse33302_method	RMA + limma	Raw CEL files
+gse33302_annotation	GPL1261 current NCBI annotation; ambiguous and one-to-many probes removed; duplicate genes averaged	Avoid ambiguous probe mappings
+gse211088_bulk_method	edgeR quasi-likelihood for non-integer Salmon expected counts	Salmon expected counts contain fractions and must not be forced into DESeq2
+gse211088_bulk_expression_filter	CPM >= 1 in at least 3 of 10 samples	Majority of the smaller group
+meta_method	direction-aware Robust Rank Aggregation separately for up and down genes	Requested integration strategy
+meta_gene_input	all genes passing dataset-specific expression filters; not DEG-only	Avoid significance-filter bias
+meta_significance	RRA BH-FDR < 0.05 and same direction in at least 2 bulk datasets	Pre-specified stable signal rule
+sd_core_definition	two hippocampal datasets concordant and Meta FDR < 0.05	Hippocampal reproducibility
+sd_cross_region_definition	SD core plus GSE211088 PFC same direction	Cross-region upgrade
+gsea_input	complete ranked statistics	Avoid cutoff-dependent pathway tests
+gsea_databases	Hallmark; Reactome; GO Biological Process; KEGG	Requested databases
+gse109315_primary	C57BL/6 mPFC: susceptible-control; susceptible-resilient; resilient-control	Balanced primary design
+gse109315_auxiliary	C57BL/6 and DBA/2 vHPC analyzed separately; effect-direction support only	Small susceptible vHPC groups
+snrna_qc	detected genes >= 200; mitochondrial fraction < 5%; upper library/features >3 MAD excluded	Nuclear RNA QC
+scrna_qc	detected genes >= 200; mitochondrial fraction < 15%; upper library/features >3 MAD excluded	Whole-cell RNA QC
+doublet_method	scDblFinder within each sample	Sample-wise doublet detection
+celltype_statistics	animal/pool-level pseudobulk with edgeR; cells are not replicates	Correct biological replication
+pseudobulk_min_cells	20 cells per biological unit and cell type	Avoid unstable pseudobulk strata
+gse275205_inference_limit	two independent pooled libraries per group; mechanism-support only, never primary discovery	Pooled n=2 limitation
+candidate_A_definition	Meta significant; hippocampal concordant; GSE109315 susceptibility support; >=1 single-cell support; feasible antibody/intervention	Specification A grade
+candidate_B_definition	strong bulk and susceptibility evidence but incomplete single-cell/PLX support	Specification B grade
+prohibited_analyses	no five-way Venn; no cross-dataset ComBat merge; no ML/ROC; no WGCNA; no cell-level pseudoreplication; no predefined P2RX7/NLRP3 screen	Explicitly prohibited in source specification

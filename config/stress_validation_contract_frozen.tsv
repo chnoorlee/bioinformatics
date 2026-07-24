@@ -1,0 +1,8 @@
+rule	value
+primary_stratum	C57BL/6Crl mPFC, 6 control + 6 resilient + 6 susceptible
+primary_contrasts	susceptible-control; susceptible-resilient; resilient-control
+strict_susceptibility_support	Both susceptible contrasts are Meta-concordant, BH-FDR<0.05 and |log2FC|>=0.25; resilient-control effect is closer to zero than susceptible-control
+suggestive_susceptibility_support	Both susceptible contrasts are Meta-concordant and nominal P<0.05; resilient-control effect is closer to zero; not called FDR-significant
+direction_only_support	Both susceptible contrasts are Meta-concordant and resilient-control is closer to zero, without nominal significance
+vhpc_inference	C57BL/6Crl and DBA/2Crl analyzed separately; direction/effect support only, not required to reach FDR
+multiple_testing	BH within each transcriptome-wide contrast; BH across the two predefined Meta gene sets in GSEA

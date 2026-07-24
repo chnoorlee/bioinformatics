@@ -1,0 +1,15 @@
+symbol	source	rationale
+P2rx7	Manual core; purinergic inflammasome literature	ATP-gated upstream inflammasome trigger; assessed post hoc only
+Panx1	Manual core; inflammasome literature	ATP/pore signaling upstream of inflammasome activation
+Txnip	Manual core; NLRP3 literature	Stress-responsive NLRP3 regulator
+Nek7	Reactome/manual core	NLRP3 licensing factor
+Nlrp3	Reactome NLRP3 inflammasome	Inflammasome sensor
+Pycard	Reactome inflammasomes	ASC adaptor
+Casp1	GO/Reactome pyroptosis	Canonical inflammatory caspase
+Casp4	GO/Reactome non-canonical inflammasome	Current mouse symbol for the non-canonical inflammatory caspase historically called Casp11
+Gsdmd	GO/Reactome pyroptosis	Canonical pore-forming executioner
+Gsdme	Manual gasdermin core	Alternative gasdermin executioner
+Il1b	GO/Reactome interleukin-1 signaling	Inflammatory caspase substrate; not sufficient alone to prove pyroptosis
+Il18	GO/Reactome inflammasomes	Inflammatory caspase substrate
+Hmgb1	Manual core	Damage-associated mediator released during lytic death
+Ninj1	Manual core	Plasma-membrane rupture mediator downstream of lytic cell death

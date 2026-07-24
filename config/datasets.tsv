@@ -1,0 +1,6 @@
+dataset	role	species	tissue	assay	planned_comparison	primary_or_auxiliary
+GSE166831	SD bulk discovery	Mus musculus	whole hippocampus	RNA-seq counts	SD vs control	primary
+GSE33302	SD bulk discovery	Mus musculus	hippocampus	Affymetrix CEL	SD vs control	primary
+GSE211088	SD bulk discovery and cell localization	Mus musculus	prefrontal cortex	bulk RNA-seq and snRNA-seq	SD vs control	primary
+GSE109315	stress susceptibility validation	Mus musculus	mPFC and vHPC	logCPM matrix	susceptible vs control; susceptible vs resilient; resilient vs control	mPFC primary; vHPC auxiliary
+GSE275205	microglia intervention support	Mus musculus	hippocampus	scRNA-seq	Stress-Veh vs Con-Veh; Stress-PLX vs Stress-Veh	auxiliary
